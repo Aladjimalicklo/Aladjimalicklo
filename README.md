@@ -59,7 +59,7 @@ available  : true
 
 ---
 
-### 🧱 [crud-master](https://github.com/TON-USERNAME/crud-master) — Microservices Architecture with API Gateway
+### 🧱 [crud-master](https://github.com/Aladjimalicklo/crud-master.git) — Microservices Architecture with API Gateway
 
 > Conception d'une plateforme de streaming composée de 3 services indépendants orchestrés via un API Gateway, avec communication HTTP et messagerie asynchrone RabbitMQ.
 
@@ -92,7 +92,7 @@ Architecture :
 
 ---
 
-### 🐳 [play-with-containers](https://github.com/TON-USERNAME/play-with-containers) — Containerisation complète avec Docker
+### 🐳 [play-with-containers](https://github.com/Aladjimalicklo/play-with-containers.git) — Containerisation complète avec Docker
 
 > Migration de l'architecture microservices vers Docker : Dockerfiles optimisés, réseau isolé, volumes persistants et orchestration via Docker Compose.
 
@@ -124,7 +124,7 @@ docker-compose up
 
 ---
 
-### ☸️ [orchestrator](https://github.com/TON-USERNAME/orchestrator) — Déploiement Kubernetes avec K3s
+### ☸️ [orchestrator](https://github.com/Aladjimalicklo/orchestrator.git) — Déploiement Kubernetes avec K3s
 
 > Déploiement de l'architecture microservices sur un cluster K3s (master + agent) via Vagrant, avec auto-scaling horizontal, StatefulSets et secrets Kubernetes.
 
@@ -158,7 +158,7 @@ Cluster K3s (Vagrant)
 
 ---
 
-### ☁️ [cloud-design](https://github.com/TON-USERNAME/cloud-design) — Architecture Microservices sur AWS
+### ☁️ [cloud-design](https://github.com/Aladjimalicklo/cloud-design.git) — Architecture Microservices sur AWS
 
 > Déploiement de l'architecture microservices sur AWS en appliquant les piliers : scalabilité, haute disponibilité, sécurité (VPC, Cognito) et Infrastructure as Code via Terraform.
 
@@ -191,7 +191,7 @@ AWS Cognito (Auth) ──► ELB (Load Balancer)
 
 ---
 
-### 🚀 [code-keeper](https://github.com/TON-USERNAME/code-keeper) — Pipeline CI/CD complet GitLab
+### 🚀 [code-keeper](https://github.com/Aladjimalicklo/code-keeper.git) — Pipeline CI/CD complet GitLab
 
 > Conception et déploiement d'un pipeline CI/CD end-to-end sur GitLab auto-hébergé (déployé via Ansible) pour les 3 microservices — de la sécurité du code jusqu'au déploiement en production avec approbation manuelle.
 
