@@ -11,9 +11,9 @@
 ## `$ whoami`
 
 ```yaml
-name       : "[Ton Prénom & Nom]"
-role       : Junior DevOps Engineer
-location   : "[Ta ville, Pays]"
+name       : "[Aladji Malick LO]"
+role       : Junior DevOps/Mlops Engineer
+location   : "[Dakar, Senegal]"
 focus      : Microservices · Conteneurisation · CI/CD · Cloud · IaC
 available  : true
 ```
@@ -249,9 +249,9 @@ Code Push / PR
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/TON-PROFIL)
-[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TON-USERNAME)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ton@email.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aladjimalicklo)
+[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aladjimalicklo)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](aladjimalick.lo@unchk.edu.sn)
 
 </div>
 
